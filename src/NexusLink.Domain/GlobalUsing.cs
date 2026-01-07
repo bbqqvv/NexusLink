@@ -1,0 +1,1 @@
+global using NexusLink.Domain.Common;

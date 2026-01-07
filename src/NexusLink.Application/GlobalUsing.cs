@@ -1,0 +1,14 @@
+global using System.Reflection;
+global using System.Text.Json;
+global using FluentValidation;
+global using MediatR;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.Extensions.Configuration;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Options;
+global using NexusLink.Application.Behaviors;
+global using NexusLink.Application.Common;
+global using NexusLink.Application.Common.Interfaces;
+global using NexusLink.Application.Dtos;
+global using NexusLink.Domain.Entities;
+global using NexusLink.Shared;
